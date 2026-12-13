@@ -1,0 +1,11 @@
+*.pt
+*.pth
+*.h5
+*.npy
+*.npz
+*.pck
+*.pkl
+data/
+figures/
+__pycache__/
+.ipynb_checkpoints/
